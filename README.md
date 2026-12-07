@@ -6,10 +6,11 @@ Refreshed daily by a [GitHub Action](.github/workflows/update-contributions.yml)
 ## Recent activity
 
 <!-- CONTRIBUTIONS:START -->
-_Last updated: 2026-12-06 · 19 PRs merged · 3 repos in the list below_
+_Last updated: 2026-12-07 · 19 PRs merged · 3 repos in the list below_
 
 | Type | Title | Repo | Status | Date |
 |------|-------|------|--------|------|
+| PR | [perf(text-match): build a screen's text index once, and window with bisect](https://github.com/mozarkai/optics-framework/pull/1810) | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | 🟢 Open | 2026-12-07 |
 | Issue | [perf(text-match): reading an OCR screen re-tokenizes everything per detection — a 250-word screen costs 0.4–1.3 s](https://github.com/mozarkai/optics-framework/issues/1790) | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | 🟢 Open | 2026-12-06 |
 | PR | [docs: align API docs and add agent steering specs](https://github.com/pakistan-hijri/hijri-api/pull/25) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟣 Merged | 2026-11-21 |
 | PR | [fix(hijri): make confirmed and predicted months join up](https://github.com/pakistan-hijri/hijri-api/pull/24) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟣 Merged | 2026-11-21 |
@@ -24,7 +25,6 @@ _Last updated: 2026-12-06 · 19 PRs merged · 3 repos in the list below_
 | Issue | [Add a minimal Python reader example](https://github.com/pakistan-hijri/hijri-api/issues/12) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟢 Open | 2026-10-17 |
 | Issue | [Validate a prayer profile against the PMD timetable](https://github.com/pakistan-hijri/hijri-api/issues/11) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟢 Open | 2026-10-17 |
 | Issue | [Document an alternative external dispatcher for the watcher](https://github.com/pakistan-hijri/hijri-api/issues/10) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟢 Open | 2026-10-17 |
-| Issue | [Document the JSON API with a worked example](https://github.com/pakistan-hijri/hijri-api/issues/9) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟢 Open | 2026-10-17 |
 <!-- CONTRIBUTIONS:END -->
 
 ---
