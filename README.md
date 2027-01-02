@@ -6,12 +6,12 @@ Refreshed daily by a [GitHub Action](.github/workflows/update-contributions.yml)
 ## Recent activity
 
 <!-- CONTRIBUTIONS:START -->
-_Last updated: 2027-01-01 · 20 PRs merged · 4 repos in the list below_
+_Last updated: 2027-01-02 · 21 PRs merged · 4 repos in the list below_
 
 | Type | Title | Repo | Status | Date |
 |------|-------|------|--------|------|
-| PR | [fix(desktop): keep storage breadcrumbs visible on folder errors](https://github.com/sharjeelmazhar/continuum/pull/2) | [sharjeelmazhar/continuum](https://github.com/sharjeelmazhar/continuum) | 🟢 Open | 2026-12-23 |
-| Issue | [Files page: breadcrumbs disappear when a folder can't be opened](https://github.com/sharjeelmazhar/continuum/issues/1) | [sharjeelmazhar/continuum](https://github.com/sharjeelmazhar/continuum) | 🟢 Open | 2026-12-23 |
+| PR | [fix(desktop): keep storage breadcrumbs visible on folder errors](https://github.com/sharjeelmazhar/continuum/pull/2) | [sharjeelmazhar/continuum](https://github.com/sharjeelmazhar/continuum) | 🟣 Merged | 2026-12-23 |
+| Issue | [Files page: breadcrumbs disappear when a folder can't be opened](https://github.com/sharjeelmazhar/continuum/issues/1) | [sharjeelmazhar/continuum](https://github.com/sharjeelmazhar/continuum) | 🔴 Closed | 2026-12-23 |
 | PR | [fix(scanner): ignore irrelevant articles and fix PR creation path](https://github.com/pakistan-hijri/hijri-api/pull/29) | [pakistan-hijri/hijri-api](https://github.com/pakistan-hijri/hijri-api) | 🟣 Merged | 2026-12-23 |
 | PR | [perf(text-match): build a screen's text index once, and window with bisect](https://github.com/mozarkai/optics-framework/pull/1810) | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | 🟢 Open | 2026-12-07 |
 | Issue | [perf(text-match): reading an OCR screen re-tokenizes everything per detection — a 250-word screen costs 0.4–1.3 s](https://github.com/mozarkai/optics-framework/issues/1790) | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework) | 🟢 Open | 2026-12-06 |
